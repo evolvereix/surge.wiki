@@ -1,7 +1,7 @@
 Welcome to the surge wiki!
 
 <p align="center">
-<img width="300" src="https://github.com/evolvereix/surge/assets/37773107/2ba1fabd-d509-4575-a995-8b92379e961e" />
+<img  width="600" src="https://github.com/evolvereix/surge/assets/37773107/2ba1fabd-d509-4575-a995-8b92379e961e" />
 <br>
 <sub><samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Surge iOS | <a href="https://apps.apple.com/app/surge-5/id1442620678">5.20.0 or later</a></samp></sub>
 <br>
